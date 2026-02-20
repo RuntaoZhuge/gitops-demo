@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/RuntaoZhuge/Ba-Zi.git
     targetRevision: main
-    path: deploy
+    path: bazi/deploy
   destination:
     server: https://kubernetes.default.svc
     namespace: bazi
