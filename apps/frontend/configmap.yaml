@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-html
+  namespace: demo-app
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head><title>GitOps Demo</title></head>
+    <body style="font-family:sans-serif;text-align:center;padding:50px">
+      <h1>🚀 GitOps Demo - v1.0</h1>
+      <p>Deployed by ArgoCD from GitHub!</p>
+      <p>Server: K3s on Tencent Cloud</p>
+    </body>
+    </html>
